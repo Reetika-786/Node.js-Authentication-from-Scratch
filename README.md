@@ -1,4 +1,6 @@
-# URL Shortener with Authentication
+# URL Shortener with Authentication (SESSION BASED)
+
+# This is stateful authentication
 
 A simple URL shortener web application built with Node.js, Express, MongoDB, and EJS.  
 
